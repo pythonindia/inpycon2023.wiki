@@ -54,7 +54,10 @@ Basic knowledge of web development with an MVC framework. [Frappe Framework](fra
 
 **Frappe Framework Setup**: https://github.com/frappe/frappe#installation
 
+**Good First Issues**: https://github.com/orgs/frappe/projects/61/views/1
+
 **Mentor**: [Core Frappe Team](https://frappe.io/about)
+
 
 _Source_: [Link](https://in.pycon.org/cfp/devsprint-2023/proposals/frappe-framework-low-codeno-code-full-stack-web-development-framework~erk8K/)
 
