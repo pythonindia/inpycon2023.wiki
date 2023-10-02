@@ -1,2 +1,0 @@
-<div class="col-md-12 pb-5 text-center"><img alt="PyCon Logo" loading="lazy" width="604" height="166" decoding="async" data-nimg="1" class="img-fluid" style="color:transparent" src="https://github.com/pythonindia/inpycon2023/assets/10486343/8c45b394-97f4-433b-88c5-1fb084c4895f"></div>
-<!--<img width="625" alt="pycon-website-footer" src="https://github.com/pythonindia/inpycon2023/assets/10486343/8c45b394-97f4-433b-88c5-1fb084c4895f">-->
