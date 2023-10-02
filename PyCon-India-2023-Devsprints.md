@@ -164,6 +164,8 @@ Extensible:
 
 **Learn concepts** : https://tour.beam.apache.org/
 
+**How to Contribute to Apache Beam**: https://beam.apache.org/contribute/
+
 Mentor: [Tanbir Sohail](https://github.com/tanbirsohail) [Dolly Sharma](https://github.com/DrishaS23)
 
 
