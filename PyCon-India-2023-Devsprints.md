@@ -56,6 +56,8 @@ Basic knowledge of web development with an MVC framework. [Frappe Framework](fra
 
 **Good First Issues**: https://github.com/orgs/frappe/projects/61/views/1
 
+**Telegram Group**: https://t.me/+YMIqUhmh2bk2ZGNl
+
 **Mentor**: [Core Frappe Team](https://frappe.io/about)
 
 
