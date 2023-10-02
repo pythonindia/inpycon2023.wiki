@@ -168,7 +168,9 @@ Extensible:
 
 **Apache Beam Issues to Work On** : https://github.com/apache/beam/contribute
 
-Quickstart Example : https://github.com/apache/beam/blob/master/sdks/python/apache_beam/examples/wordcount.py
+**Quickstart Example** : https://github.com/apache/beam/blob/master/sdks/python/apache_beam/examples/wordcount.py
+
+**Starter tasks for beginners** : https://issues.apache.org/jira/browse/BEAM-123?filter=12343676
 
 Mentor: [Tanbir Sohail](https://github.com/tanbirsohail) [Dolly Sharma](https://github.com/DrishaS23)
 
