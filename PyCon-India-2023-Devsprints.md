@@ -85,9 +85,44 @@ Mentor: [Nikhil Maan](https://github.com/sc0rpi0n101)
 
 _Source_: [Link](https://in.pycon.org/cfp/devsprint-2023/proposals/sympy-python-library-for-symbolic-mathematics~dG6R8/)
 
+## Hands-on first time contribution into Apache Airflow
+This will be a hands-on session with the first 30 minutes being walk walkdown about the data orchestrator Apache Airflow, its parts, the community and where to go and seek help, how help can be asked effectively in an Open source community, and place to look for the first time contributors. With that said, we will try hands-on in setting up the development environment in your instance. Picking up the first-time contributors tags from the issue list and making contributions. This will have also introduction about using the git version control tool for making contribution to huge projects in Open-source.
 
+The goal of this devsprint is to give a glimpse of how contributing to an open-source project will look like and give directions on further contribution.
 
+### Prerequisites
+Laptop - ( Linux / Mac(MacOS/ARM)) - 4GB RAM, 40GB disk space, and at least 2 cores ( Installing in Windows machine is not easy and we need to have WSL2 installed to do it)
 
+For this session, we are going to use Docker containers and Docker compose way of installation which can be done during session
 
+With the above said, we will follow the set of commands given in the guidelines and set our environment during the session.
 
+Contributors Guide: https://github.com/apache/airflow/blob/main/CONTRIBUTORS_QUICK_START.rst#contributors-quick-start
 
+**Project Repository**: https://github.com/apache/airflow
+
+Mentor: [Bowrna](https://github.com/Bowrna)
+
+_Source_: [Link](https://in.pycon.org/cfp/devsprint-2023/proposals/hands-on-first-time-contribution-into-apache-airflow~dJ68P/)
+
+## Enhancing junction as a Speaker Management System
+junction started as a CFP management system by the Python India Developers. It has been passed down by generations of PyCon India Team for serving as the single platform for submitting proposals for PyCon India every year. Over the years we have maintained junction to support all cases for the CFP team of PyCon India growing through their feedback.
+
+The need of the hour is to
+- junction should get a UI update. The UI is pretty stale now
+- Performance improvements for junction in terms of Loading Reviewer Vote data, sending email notifications and other slow corners.
+- Update junction CI/CD
+- Have a full fledged Speaker Management system so that we do not send multiple forms to the Speaker
+- We should do Speaker Travel & Accommodation Confirmation via junction as well, so that it can serve as single source of truth for Conference organizers
+
+### Prerequisites
+- Docker
+- Knowledge of Python
+- Basic Knowledge of CSS
+- Knowledge of Django Framework will be a plus
+
+**Project Repository**: https://github.com/pythonindia/junction
+
+Mentor: [Ananyo Maiti](https://github.com/ananyo2012)
+
+_Source_: [Link](https://in.pycon.org/cfp/devsprint-2023/proposals/enhancing-junction-as-a-speaker-management-system~aKr8Y/)
