@@ -52,6 +52,8 @@ Basic knowledge of web development with an MVC framework. Frappe Framework is wr
 
 **Project Repository**: https://github.com/frappe/frappe
 
+[Project Introduction](https://docs.google.com/presentation/d/1tbCuN-4ik06nRvx4IoVLqMNmpRjTXwlXwgWu-ZHvG_w/edit?usp=sharing)
+
 Mentor: [Core Frappe Team](https://frappe.io/)
 
 _Source_: [Link](https://in.pycon.org/cfp/devsprint-2023/proposals/frappe-framework-low-codeno-code-full-stack-web-development-framework~erk8K/)
