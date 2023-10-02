@@ -117,6 +117,7 @@ The need of the hour is to
 
 ### Prerequisites
 - Docker
+- Git
 - Knowledge of Python
 - Basic Knowledge of CSS
 - Knowledge of Django Framework will be a plus
