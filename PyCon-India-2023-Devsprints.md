@@ -138,3 +138,32 @@ The need of the hour is to
 Mentor: [Ananyo Maiti](https://github.com/ananyo2012)
 
 _Source_: [Link](https://in.pycon.org/cfp/devsprint-2023/proposals/enhancing-junction-as-a-speaker-management-system~aKr8Y/)
+
+## Getting started with Apache Beam
+
+Beam is the open source project
+ * Unified programming model
+ * Portable
+ * Multiple Runners
+ * Multiple Languages (Java, Python, Go*)
+Extensible:
+ * IO: GCP + major open source + APIs
+ * DSLs: SQL, Scala
+
+
+### Prerequisites
+
+- Knowledge of Python
+- Basic knowledge of data processing
+- Knowledge of Apache Beam framework is a plus
+- Knowledge of Apache Airflow is a plus
+
+**Project Repository**: https://github.com/apache/beam
+
+**Beam Playground** : https://play.beam.apache.org/
+
+**Learn concepts** : https://tour.beam.apache.org/
+
+Mentor: [Tanbir Sohail](https://github.com/tanbirsohail)
+
+
