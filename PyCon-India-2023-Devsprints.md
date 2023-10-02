@@ -156,7 +156,7 @@ Extensible:
 - Knowledge of Python
 - Basic knowledge of data processing
 - Knowledge of Apache Beam framework is a plus
-- Knowledge of Apache Airflow is a plus
+- Knowledge of stream processing frameworks is a plus
 
 **Project Repository**: https://github.com/apache/beam
 
