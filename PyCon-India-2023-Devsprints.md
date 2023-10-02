@@ -48,13 +48,13 @@ _Source_: [Link](https://in.pycon.org/cfp/devsprint-2023/proposals/building-comp
 Get up and running with contributing to a world-class web development Framework: [Frappe Framework](https://frappeframework.com)
 
 ### Prerequisites
-Basic knowledge of web development with an MVC framework. Frappe Framework is written in **Python & JavaScript**.
+Basic knowledge of web development with an MVC framework. [Frappe Framework](frappeframework.com) is written in **Python & JavaScript**.
 
-**Project Repository**: https://github.com/frappe/frappe
+**Project Introduction**: [Link](https://docs.google.com/presentation/d/1tbCuN-4ik06nRvx4IoVLqMNmpRjTXwlXwgWu-ZHvG_w/edit?usp=sharing)
 
-[Project Introduction](https://docs.google.com/presentation/d/1tbCuN-4ik06nRvx4IoVLqMNmpRjTXwlXwgWu-ZHvG_w/edit?usp=sharing)
+**Frappe Framework Setup**: https://github.com/frappe/frappe#installation
 
-Mentor: [Core Frappe Team](https://frappe.io/)
+**Mentor**: [Core Frappe Team](https://frappe.io/about)
 
 _Source_: [Link](https://in.pycon.org/cfp/devsprint-2023/proposals/frappe-framework-low-codeno-code-full-stack-web-development-framework~erk8K/)
 
