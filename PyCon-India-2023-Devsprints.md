@@ -168,6 +168,8 @@ Extensible:
 
 **Apache Beam Issues to Work On** : https://github.com/apache/beam/contribute
 
+Quickstart Example : https://github.com/apache/beam/blob/master/sdks/python/apache_beam/examples/wordcount.py
+
 Mentor: [Tanbir Sohail](https://github.com/tanbirsohail) [Dolly Sharma](https://github.com/DrishaS23)
 
 
