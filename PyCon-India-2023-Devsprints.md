@@ -18,6 +18,8 @@ You will be expected to have some understanding of the following:
 - Python
 - Git & GitHub workflow
 
+[Setup Instructions](https://github.com/lcompilers/lpython#installation)
+
 **Project Repository**: https://github.com/lcompilers/lpython
 
 Mentor: [Ubaid Shaikh](https://github.com/Shaikh-Ubaid)
